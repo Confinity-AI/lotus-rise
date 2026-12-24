@@ -5,6 +5,7 @@
 - Lotus Rise is a standalone public-benefit AI tools company for foundations and nonprofits.
 - Lead with tools and practical outcomes. Do not reintroduce advisory, consulting, or agency positioning.
 - Janus is the first product. Evaluation is in private preview; grant reporting, strategy, and insights are roadmap modules.
+- Giving is the second product and lives on its own subdomain, `https://giving.lotusrise.org/`. This site links to it from the header, the hero, one home section and the footer. It is in pilot and online giving is not open: keep that label, and never put a give button on this site.
 - Keep public language natural, concise, specific, and evidence-bound.
 
 ## Public scope

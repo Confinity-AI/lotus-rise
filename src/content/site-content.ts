@@ -7,10 +7,13 @@ export const siteContent = {
   },
   navigation: [
     { label: "Janus", href: "/janus/", page: "janus" },
+    { label: "Giving", href: "https://giving.lotusrise.org/", page: "giving" },
     { label: "About us", href: "/team/", page: "team" },
   ],
   actions: {
     exploreJanus: "Explore Janus",
+    visitGiving: "Visit Giving",
+    applyGiving: "Apply for your nonprofit",
     fullScreen: "Full screen",
     exploreEvaluation: "Explore Evaluation",
     requestPreview: "Request a preview",
@@ -82,6 +85,13 @@ export const siteContent = {
         alt: "Real Janus screen showing a reviewed evaluation report",
       },
     ],
+  },
+  giving: {
+    title: "Meet Giving.",
+    status: "Pilot. Online giving is not open yet.",
+    body: "Giving is a campaign page for one clear need: what the money pays for, and updates backed by the records a nonprofit already keeps. It starts with nonprofits in India.",
+    href: "https://giving.lotusrise.org/",
+    applyHref: "https://giving.lotusrise.org/apply/",
   },
   proof: {
     quote:

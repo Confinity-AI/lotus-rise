@@ -9,7 +9,7 @@ import { HiArrowRight } from "react-icons/hi2";
 const [programPath] = siteContent.janus.views;
 
 export function LotusRiseHome() {
-  const { hero, janus, proof, closing, actions } = siteContent;
+  const { hero, janus, giving, proof, closing, actions } = siteContent;
 
   return (
     <div className="direction-connected">
@@ -28,6 +28,15 @@ export function LotusRiseHome() {
                     data-cta={actions.exploreJanus}
                   >
                     {actions.exploreJanus} <HiArrowRight aria-hidden="true" />
+                  </StaticLinkButton>
+                  {/* Giving lives on its own subdomain. The hero keeps its one filled action. */}
+                  <StaticLinkButton
+                    className="button button-secondary"
+                    variant="secondary"
+                    href={giving.href}
+                    data-cta={actions.visitGiving}
+                  >
+                    {actions.visitGiving}
                   </StaticLinkButton>
                 </div>
               </div>
@@ -98,6 +107,35 @@ export function LotusRiseHome() {
               {proof.title}
               <br />
               {proof.organization}
+            </div>
+          </div>
+        </section>
+
+        <section className="giving-intro" id="giving" aria-labelledby="giving-title">
+          <div className="container giving-intro-inner reveal">
+            <div>
+              <p className="giving-status">
+                <i /> {giving.status}
+              </p>
+              <h2 id="giving-title">{giving.title}</h2>
+              <p className="giving-body">{giving.body}</p>
+            </div>
+            <div className="giving-intro-actions">
+              <StaticLinkButton
+                className="button button-primary"
+                href={giving.href}
+                data-cta={actions.visitGiving}
+              >
+                {actions.visitGiving} <HiArrowRight aria-hidden="true" />
+              </StaticLinkButton>
+              <StaticLinkButton
+                className="button button-secondary"
+                variant="secondary"
+                href={giving.applyHref}
+                data-cta={actions.applyGiving}
+              >
+                {actions.applyGiving}
+              </StaticLinkButton>
             </div>
           </div>
         </section>
